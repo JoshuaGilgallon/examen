@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Examen
+Comment=Intelligent, fast auto-marking
+Exec=examen
+Icon=examen
+Categories=Education;

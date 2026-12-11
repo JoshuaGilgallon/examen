@@ -1,0 +1,7 @@
+{
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "frames": 26,
+  "fps": 12,
+  "css": "background-size:3328px 128px; animation: examen-sprite 2.1667s steps(26) infinite; @keyframes examen-sprite { to { background-position: -3328px 0 } }"
+}
