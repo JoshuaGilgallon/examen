@@ -18,7 +18,13 @@ export const Route = createRootRouteWithContext()({
 			{ name: "viewport", content: "width=device-width, initial-scale=1" },
 			{ title: "Examen" },
 		],
-		links: [{ rel: "stylesheet", href: styleCss }],
+		links: [
+		  { rel: "stylesheet", href: styleCss },
+		  { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
+		  { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+		  { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+		  { rel: "manifest", href: "/site.webmanifest" },
+	],
 	}),
 	shellComponent: RootComponent,
 });
